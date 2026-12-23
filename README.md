@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello, I'm Chatree (Fluke)
+# Hello, I'm Chatree
 **Data · Python · Automation**
 
 *Turning messy data into useful answers.*
