@@ -22,12 +22,3 @@ I studied **Computer Engineering** and have worked across healthcare, agri-tech,
   </a>
 </div>
 
-### Let's Connect
-<div align="center">
-  <a href="mailto:chatree.nernplub@gmail.com">
-    <img src="https://img.shields.io/badge/Email-574964?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/chatree-nernplub1">
-    <img src="https://img.shields.io/badge/LinkedIn-574964?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
